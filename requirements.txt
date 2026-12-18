@@ -1,1 +1,1 @@
-edge-tts
+gradio_client
